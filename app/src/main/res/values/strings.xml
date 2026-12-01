@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AI Terms Offline</string>
+    <string name="search_hint">Search a term or category</string>
+    <string name="daily">Daily term</string>
+    <string name="saved">Saved</string>
+    <string name="all">All</string>
+</resources>
